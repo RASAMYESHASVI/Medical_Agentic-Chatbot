@@ -222,3 +222,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Local LangGraph conversation memory
+medical_memory.db
+medical_memory.db-shm
+medical_memory.db-wal
+
+# Other local SQLite databases
+*.sqlite
+*.sqlite3
